@@ -20,7 +20,7 @@ dependencies = [
     "python-dotenv>=1",
     "pyyaml>=6",
     "structlog>=24",
-    "sentry-sdk>=2,<3",
+    "sentry-sdk>=3,<4",
 ]
 
 [dependency-groups]
